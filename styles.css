@@ -96,3 +96,11 @@
   .hero-copy{text-align:left}
   .hero-copy .actions{justify-content:flex-start}
 }
+
+/* Final hero alignment: left aligned across desktop and mobile */
+@media(min-width:821px){
+  .hero-label{text-align:left;border-left:2px solid var(--cyan);border-right:0;padding-left:20px;padding-right:0}
+  .hero-copy{text-align:left}
+  .hero-copy .actions{justify-content:flex-start}
+  .hero-image-caption{left:18px;right:auto;text-align:left}
+}
