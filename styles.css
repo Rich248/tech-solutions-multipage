@@ -38,3 +38,27 @@
 .system-readout{padding-left:18px;border-left:1px solid rgba(125,211,239,.18)}.readout-label,.readout-foot{display:block;color:#78a9c0;font-size:.52rem;letter-spacing:.1em}.system-readout div{display:flex;align-items:baseline;gap:8px;margin-top:12px}.system-readout strong{color:#fff;font-size:2.1rem;line-height:1}.system-readout small{color:#a5cadb;font-size:.58rem}.readout-bar{height:4px!important;margin-top:14px!important;background:rgba(255,255,255,.12);overflow:hidden}.readout-bar i{display:block;width:86%;height:100%;background:linear-gradient(90deg,#2ba3d0,#7eeeb2)}.readout-foot{margin-top:13px;line-height:1.5}.dashboard-footer{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;color:#78a9c0;font-size:.5rem;letter-spacing:.08em;background:rgba(0,15,34,.32)}.dashboard-footer span:last-child{color:#f5c542}
 @keyframes terminalBlink{50%{opacity:0}}
 @media(max-width:480px){.tech-dashboard{margin-top:23px}.dashboard-grid{grid-template-columns:1fr;gap:18px;padding:18px 13px}.system-readout{padding:14px 0 0;border-left:0;border-top:1px solid rgba(125,211,239,.18)}.dashboard-footer{font-size:.44rem}.dashboard-footer span:nth-child(2){display:none}.terminal-code{font-size:.64rem}}
+
+/* Advanced motion layer for the technical hero */
+.hero:after{background-size:42px 42px;animation:gridDrift 24s linear infinite;will-change:background-position}
+.hero:before{animation:heroGlow 7s ease-in-out infinite alternate;will-change:transform,opacity}
+.tech-dashboard{position:relative;isolation:isolate;background:linear-gradient(145deg,rgba(3,32,64,.94),rgba(3,77,116,.4));background-size:180% 180%;animation:dashboardShift 12s ease-in-out infinite alternate;will-change:background-position}
+.tech-dashboard:after{content:"";position:absolute;z-index:4;left:0;right:0;top:-20%;height:2px;background:linear-gradient(90deg,transparent,rgba(117,230,255,.9),transparent);box-shadow:0 0 18px rgba(117,230,255,.7);pointer-events:none;animation:dashboardScan 6s ease-in-out infinite}
+.dashboard-top,.dashboard-grid,.dashboard-footer{position:relative;z-index:2}
+.dashboard-live b,.console-pulse{animation:signalPulse 1.8s ease-in-out infinite}
+.terminal-code span{opacity:.35;transform:translateX(-5px);animation:terminalReveal .7s var(--ease) forwards}
+.terminal-code span:nth-child(1){animation-delay:.15s}.terminal-code span:nth-child(2){animation-delay:.3s}.terminal-code span:nth-child(3){animation-delay:.45s}.terminal-code span:nth-child(4){animation-delay:.6s}.terminal-code span:nth-child(5){animation-delay:.75s}
+.readout-bar i{transform-origin:left center;animation:barLoad 2.2s var(--ease) .6s both,barPulse 3s ease-in-out 2.8s infinite alternate}
+.system-readout strong{animation:numberGlow 3s ease-in-out infinite alternate}
+.dashboard-footer span:last-child{animation:statusFlicker 4s ease-in-out infinite}
+@keyframes gridDrift{from{background-position:0 0}to{background-position:42px 42px}}
+@keyframes heroGlow{from{transform:scale(.92) translate3d(0,0,0);opacity:.65}to{transform:scale(1.08) translate3d(-25px,22px,0);opacity:1}}
+@keyframes dashboardShift{from{background-position:0 0}to{background-position:100% 100%}}
+@keyframes dashboardScan{0%,18%{transform:translateY(0);opacity:0}28%{opacity:1}78%{opacity:.8}90%,100%{transform:translateY(430px);opacity:0}}
+@keyframes signalPulse{0%,100%{box-shadow:0 0 0 0 rgba(128,239,176,.2),0 0 8px rgba(128,239,176,.8)}50%{box-shadow:0 0 0 5px rgba(128,239,176,0),0 0 18px rgba(128,239,176,1)}}
+@keyframes terminalReveal{to{opacity:1;transform:none}}
+@keyframes barLoad{from{transform:scaleX(0)}to{transform:scaleX(.86)}}
+@keyframes barPulse{from{filter:brightness(.9)}to{filter:brightness(1.35)}}
+@keyframes numberGlow{from{text-shadow:0 0 0 rgba(126,238,178,0)}to{text-shadow:0 0 18px rgba(126,238,178,.35)}}
+@keyframes statusFlicker{0%,85%,100%{opacity:1}88%{opacity:.45}91%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hero:after,.hero:before,.tech-dashboard,.tech-dashboard:after,.dashboard-live b,.terminal-code span,.readout-bar i,.system-readout strong,.dashboard-footer span:last-child{animation:none!important}.terminal-code span{opacity:1;transform:none}.readout-bar i{transform:none}}
