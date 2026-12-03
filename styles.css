@@ -104,3 +104,11 @@
   .hero-copy .actions{justify-content:flex-start}
   .hero-image-caption{left:18px;right:auto;text-align:left}
 }
+
+/* Keep the entire desktop hero content on the left */
+@media(min-width:821px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-label{max-width:760px}
+  .hero-copy{max-width:900px;margin-inline:0}
+  .hero-tech-image{max-width:900px}
+}
