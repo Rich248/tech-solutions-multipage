@@ -76,3 +76,10 @@
 @keyframes imageSheen{0%,22%{background-position:200% 0;opacity:0}42%{opacity:1}72%,100%{background-position:-20% 0;opacity:0}}
 @media(max-width:480px){.hero-tech-image{margin-top:23px;min-height:235px;border-radius:14px}.hero-tech-image img{min-height:235px}.hero-image-badge{top:12px;right:12px;font-size:.48rem}.hero-image-caption{left:14px;bottom:13px}.hero-image-caption strong{font-size:1rem}.hero-image-caption span{font-size:.65rem}}
 @media(prefers-reduced-motion:reduce){.hero-tech-image,.hero-image-sheen,.hero-image-dot{animation:none!important}}
+
+/* Desktop hero alignment correction */
+@media(min-width:821px){
+  .hero-grid{width:min(1160px,calc(100% - 40px));margin-inline:auto;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:48px}
+  .hero-label,.hero-copy{min-width:0}
+  .hero-tech-image{max-width:100%;margin-left:0;margin-right:0}
+}
