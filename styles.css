@@ -307,3 +307,10 @@
 .brand img{width:120px}
 .site-footer .brand img{width:98px}
 @media(max-width:820px){.brand img{width:110px}.site-footer .brand img{width:92px}}
+
+/* Animated transition when returning to the homepage. */
+body.home-transition:after{content:"";position:fixed;z-index:100;inset:0;background:linear-gradient(135deg,#021d3a,#0066b2 58%,#f5c542);transform:translateY(100%);animation:homePageSweep .55s var(--ease) forwards;pointer-events:none}
+body.home-transition:before{content:"TS";position:fixed;z-index:101;left:50%;top:50%;color:white;font:900 clamp(2.4rem,8vw,5rem)/1 Arial,sans-serif;letter-spacing:-.08em;transform:translate(-50%,-40%) scale(.75);opacity:0;animation:homeMarkReveal .55s ease-out .12s forwards;pointer-events:none}
+@keyframes homePageSweep{0%{transform:translateY(100%)}100%{transform:translateY(0)}}
+@keyframes homeMarkReveal{0%{opacity:0;transform:translate(-50%,-40%) scale(.75)}55%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@media(prefers-reduced-motion:reduce){body.home-transition:after{animation:none;transform:none}body.home-transition:before{animation:none;opacity:1;transform:translate(-50%,-50%)}}
