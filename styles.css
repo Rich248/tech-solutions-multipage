@@ -250,3 +250,14 @@
 @keyframes signalChipGlow{0%,100%{border-color:rgba(155,226,247,.25);color:#c7e8f5}50%{border-color:rgba(245,197,66,.72);color:#fff}}
 @media(max-width:480px){.hero-signals{gap:7px;margin-top:20px;font-size:.54rem;letter-spacing:.1em}.hero-signals span{padding:6px 8px}.hero-signals i{width:3px;height:3px}}
 @media(prefers-reduced-motion:reduce){.hero-signals span{animation:none!important}}
+
+
+/* Premium digital-future statement in the homepage opening. */
+.hero h1 em{color:var(--gold);font-style:normal;text-shadow:0 0 28px rgba(245,197,66,.18)}
+.hero-promise{display:flex;align-items:center;flex-wrap:wrap;gap:11px;margin-top:18px;color:#e2f3fa;font:800 .58rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;opacity:.92}
+.hero-promise span{animation:promiseLift 4.8s ease-in-out infinite}.hero-promise span:nth-of-type(2){animation-delay:.8s}.hero-promise span:nth-of-type(3){animation-delay:1.6s}
+.hero-promise b{color:var(--gold);font-size:.8rem;font-weight:500;animation:promiseArrow 2.4s ease-in-out infinite}
+@keyframes promiseLift{0%,100%{opacity:.62;transform:translateY(0)}50%{opacity:1;transform:translateY(-2px)}}
+@keyframes promiseArrow{0%,100%{opacity:.45;transform:translateX(0)}50%{opacity:1;transform:translateX(3px)}}
+@media(max-width:480px){.hero-promise{gap:7px;font-size:.49rem;letter-spacing:.11em}.hero-promise b{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){.hero-promise span,.hero-promise b{animation:none!important}}
