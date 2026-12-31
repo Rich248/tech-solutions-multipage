@@ -302,3 +302,8 @@
 .brand img{width:138px}
 .site-footer .brand img{width:112px}
 @media(max-width:820px){.brand img{width:124px}.site-footer .brand img{width:104px}}
+
+/* Final smaller logo adjustment. */
+.brand img{width:120px}
+.site-footer .brand img{width:98px}
+@media(max-width:820px){.brand img{width:110px}.site-footer .brand img{width:92px}}
