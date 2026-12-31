@@ -291,3 +291,9 @@
 @keyframes capabilitySweep{0%{left:-20%;opacity:0}18%{opacity:.7}100%{left:112%;opacity:0}}
 @media(max-width:820px){.hero + main .section:first-child .section-heading:after{left:18px}.hero + main .section:first-child:before{right:-250px;top:170px;width:360px;height:360px}}
 @media(prefers-reduced-motion:reduce){.hero + main .section:first-child:before,.hero + main .section:first-child:after{display:none}.hero + main .section:first-child .feature.reveal{transform:none!important}.hero + main .section:first-child .section-heading:after{transition:none}}
+
+/* Stronger rise-in motion for capability cards as they enter the viewport. */
+.hero + main .section:first-child .feature.reveal{opacity:0;transform:translateY(78px) scale(.94);transition:opacity .8s var(--ease),transform .85s var(--ease),box-shadow .3s var(--ease)}
+.hero + main .section:first-child .feature.reveal.visible{opacity:1;transform:translateY(0) scale(1)}
+.hero + main .section:first-child .feature.reveal.stagger-1{transition-delay:.16s}.hero + main .section:first-child .feature.reveal.stagger-2{transition-delay:.32s}
+@media(prefers-reduced-motion:reduce){.hero + main .section:first-child .feature.reveal{opacity:1;transform:none!important;transition:none}}
