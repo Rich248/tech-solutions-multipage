@@ -323,3 +323,8 @@
 .cta-band{padding-top:58px;padding-bottom:58px}
 @media(max-width:820px){.section{padding-top:62px;padding-bottom:62px}.page-hero{padding-top:62px;padding-bottom:56px}.cta-band{padding-top:50px;padding-bottom:50px}}
 @media(max-width:480px){.section{padding-top:54px;padding-bottom:54px}.page-hero{padding-top:54px;padding-bottom:50px}.cta-band{padding-top:44px;padding-bottom:44px}}
+
+/* Cool the human backdrop toward the Tech Solutions blue palette. */
+.hero{background:linear-gradient(90deg,rgba(1,19,47,.98) 0%,rgba(0,53,108,.91) 48%,rgba(0,42,88,.82) 100%),url('assets/home-human-backdrop-optimized.jpg') center/cover no-repeat;background-blend-mode:normal}
+.hero:after{opacity:.13}
+@media(max-width:820px){.hero{background:linear-gradient(180deg,rgba(1,19,47,.97) 0%,rgba(0,53,108,.9) 56%,rgba(0,42,88,.86) 100%),url('assets/home-human-backdrop-optimized.jpg') center/cover no-repeat}}
